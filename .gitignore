@@ -3,6 +3,7 @@
 *.lck
 *.round-tracks-config
 *-backups/
+.history/
 fp-info-cache
 sym-lib-table
 fp-lib-table
