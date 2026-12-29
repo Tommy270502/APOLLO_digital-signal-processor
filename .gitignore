@@ -7,9 +7,11 @@
 fp-info-cache
 sym-lib-table
 fp-lib-table
+# the pedal's own library table and its order files belong to the project
+!hardware/**/sym-lib-table
 
 # STM32CubeIDE / Eclipse local metadata
-Software/.metadata/
+legacy/Software/.metadata/
 **/.metadata/
 **/.settings/
 
@@ -30,7 +32,7 @@ objects.list
 objects.mk
 sources.mk
 makefile
-!tests/host/Makefile
+!**/Makefile
 subdir.mk
 
 # Host-side build outputs
@@ -63,3 +65,13 @@ desktop.ini
 CLAUDE.md
 AGENTS.md
 .github/copilot-instructions.md
+
+# KiCad tool call lists that the scripts in hardware/tools write again (kept: routes, stitching, one-time texts)
+hardware/tools/0*.json*
+hardware/tools/1[0-478]_*.json
+hardware/tools/2[02]_*.json
+__pycache__/
+hardware/backups/
+!hardware/production/**/*.zip
+# holds paths of the computer that made the export
+hardware/production/*/manifest.json

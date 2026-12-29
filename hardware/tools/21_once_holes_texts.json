@@ -1,0 +1,278 @@
+[
+ {
+  "tool": "open_project",
+  "args": {
+   "filename": "BOARD.kicad_pro"
+  }
+ },
+ {
+  "tool": "delete_component",
+  "args": {
+   "reference": "MH1"
+  }
+ },
+ {
+  "tool": "delete_component",
+  "args": {
+   "reference": "MH2"
+  }
+ },
+ {
+  "tool": "delete_component",
+  "args": {
+   "reference": "MH3"
+  }
+ },
+ {
+  "tool": "delete_component",
+  "args": {
+   "reference": "MH4"
+  }
+ },
+ {
+  "tool": "place_component",
+  "args": {
+   "componentId": "MountingHole:MountingHole_3.2mm_M3",
+   "footprint": "MountingHole:MountingHole_3.2mm_M3",
+   "reference": "MH1",
+   "value": "M3",
+   "position": {
+    "x": 104,
+    "y": 138,
+    "unit": "mm"
+   },
+   "rotation": 0,
+   "layer": "F.Cu",
+   "boardPath": "BOARD.kicad_pcb"
+  }
+ },
+ {
+  "tool": "place_component",
+  "args": {
+   "componentId": "MountingHole:MountingHole_3.2mm_M3",
+   "footprint": "MountingHole:MountingHole_3.2mm_M3",
+   "reference": "MH2",
+   "value": "M3",
+   "position": {
+    "x": 196,
+    "y": 138,
+    "unit": "mm"
+   },
+   "rotation": 0,
+   "layer": "F.Cu",
+   "boardPath": "BOARD.kicad_pcb"
+  }
+ },
+ {
+  "tool": "place_component",
+  "args": {
+   "componentId": "MountingHole:MountingHole_3.2mm_M3",
+   "footprint": "MountingHole:MountingHole_3.2mm_M3",
+   "reference": "MH3",
+   "value": "M3",
+   "position": {
+    "x": 104,
+    "y": 110,
+    "unit": "mm"
+   },
+   "rotation": 0,
+   "layer": "F.Cu",
+   "boardPath": "BOARD.kicad_pcb"
+  }
+ },
+ {
+  "tool": "place_component",
+  "args": {
+   "componentId": "MountingHole:MountingHole_3.2mm_M3",
+   "footprint": "MountingHole:MountingHole_3.2mm_M3",
+   "reference": "MH4",
+   "value": "M3",
+   "position": {
+    "x": 196,
+    "y": 113.5,
+    "unit": "mm"
+   },
+   "rotation": 0,
+   "layer": "F.Cu",
+   "boardPath": "BOARD.kicad_pcb"
+  }
+ },
+ {
+  "tool": "add_board_text",
+  "args": {
+   "text": "IN",
+   "position": {
+    "x": 111.7,
+    "y": 85,
+    "unit": "mm"
+   },
+   "layer": "B.SilkS",
+   "size": 1.6,
+   "thickness": 0.25
+  }
+ },
+ {
+  "tool": "add_board_text",
+  "args": {
+   "text": "OUT",
+   "position": {
+    "x": 132,
+    "y": 95,
+    "unit": "mm"
+   },
+   "layer": "B.SilkS",
+   "size": 1.6,
+   "thickness": 0.25
+  }
+ },
+ {
+  "tool": "add_board_text",
+  "args": {
+   "text": "EXP",
+   "position": {
+    "x": 152.3,
+    "y": 84.5,
+    "unit": "mm"
+   },
+   "layer": "B.SilkS",
+   "size": 1.6,
+   "thickness": 0.25
+  }
+ },
+ {
+  "tool": "add_board_text",
+  "args": {
+   "text": "MIDI",
+   "position": {
+    "x": 167.8,
+    "y": 86.3,
+    "unit": "mm"
+   },
+   "layer": "B.SilkS",
+   "size": 1.4,
+   "thickness": 0.2
+  }
+ },
+ {
+  "tool": "add_board_text",
+  "args": {
+   "text": "USB-C PD 9V",
+   "position": {
+    "x": 178.2,
+    "y": 96.5,
+    "unit": "mm"
+   },
+   "layer": "B.SilkS",
+   "size": 1.4,
+   "thickness": 0.2
+  }
+ },
+ {
+  "tool": "add_board_text",
+  "args": {
+   "text": "APOLLO 2",
+   "position": {
+    "x": 132,
+    "y": 87.5,
+    "unit": "mm"
+   },
+   "layer": "B.Mask",
+   "size": 2.0,
+   "thickness": 0.4
+  }
+ },
+ {
+  "tool": "add_board_text",
+  "args": {
+   "text": "rev A  2026-12",
+   "position": {
+    "x": 132,
+    "y": 91.2,
+    "unit": "mm"
+   },
+   "layer": "B.SilkS",
+   "size": 1,
+   "thickness": 0.15
+  }
+ },
+ {
+  "tool": "add_board_text",
+  "args": {
+   "text": "BYPASS",
+   "position": {
+    "x": 122.5,
+    "y": 129.4,
+    "unit": "mm"
+   },
+   "layer": "F.SilkS",
+   "size": 1.2,
+   "thickness": 0.18
+  }
+ },
+ {
+  "tool": "add_board_text",
+  "args": {
+   "text": "TAP",
+   "position": {
+    "x": 142,
+    "y": 129.4,
+    "unit": "mm"
+   },
+   "layer": "F.SilkS",
+   "size": 1.2,
+   "thickness": 0.18
+  }
+ },
+ {
+  "tool": "add_board_text",
+  "args": {
+   "text": "RESET",
+   "position": {
+    "x": 159,
+    "y": 135.6,
+    "unit": "mm"
+   },
+   "layer": "F.SilkS",
+   "size": 1.2,
+   "thickness": 0.18
+  }
+ },
+ {
+  "tool": "add_board_text",
+  "args": {
+   "text": "BOOT",
+   "position": {
+    "x": 177,
+    "y": 135.6,
+    "unit": "mm"
+   },
+   "layer": "F.SilkS",
+   "size": 1.2,
+   "thickness": 0.18
+  }
+ },
+ {
+  "tool": "add_board_text",
+  "args": {
+   "text": "SWD",
+   "position": {
+    "x": 165.6,
+    "y": 138.7,
+    "unit": "mm"
+   },
+   "layer": "F.SilkS",
+   "size": 1.2,
+   "thickness": 0.18
+  }
+ },
+ {
+  "tool": "mirror_back_side_text",
+  "args": {
+   "boardPath": "BOARD.kicad_pcb"
+  }
+ },
+ {
+  "tool": "save_project",
+  "args": {}
+ }
+]

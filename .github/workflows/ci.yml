@@ -12,14 +12,11 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Run host tests
-        run: make -C tests/host test
+      - name: Test the pedal's effects and control logic
+        run: make -C firmware test
 
-      - name: Check required docs
-        run: |
-          test -f README.md
-          test -f REPOSITORY_STRUCTURE.md
-          test -f docs/architecture.md
-          test -f docs/firmware.md
-          test -f docs/dsp_filters.md
-          test -f docs/validation.md
+      - name: The same tests with memory and arithmetic checks
+        run: make -C firmware sanitize
+
+      - name: Test the first APOLLO's firmware
+        run: make -C legacy/tests/host test

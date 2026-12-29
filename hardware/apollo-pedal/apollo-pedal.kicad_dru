@@ -1,0 +1,31 @@
+(version 1)
+
+(rule "mcp_trace_bend"
+  (condition "!A.hasNetclass('Power')")
+  (constraint track_angle (min 134))
+)
+
+(rule "mcp_class_width_Default"
+  (condition "A.hasNetclass('Default') && !A.hasNetclass('Audio') && !A.hasNetclass('Power') && !A.hasNetclass('USB_90R_DIFF')")
+  (constraint track_width (min 0.15mm) (opt 0.15mm) (max 0.15mm))
+)
+
+(rule "mcp_class_width_Power"
+  (condition "A.hasNetclass('Power')")
+  (constraint track_width (min 0.3mm) (opt 0.3mm) (max 0.3mm))
+)
+
+(rule "mcp_class_width_USB_90R_DIFF"
+  (condition "A.hasNetclass('USB_90R_DIFF')")
+  (constraint track_width (min 0.28mm) (opt 0.28mm) (max 0.28mm))
+)
+
+(rule "mcp_pair_skew_USB_90R_DIFF"
+  (condition "A.hasNetclass('USB_90R_DIFF')")
+  (constraint skew (max 1mm) (within_diff_pairs))
+)
+
+(rule "mcp_class_width_Audio"
+  (condition "A.hasNetclass('Audio')")
+  (constraint track_width (min 0.2mm) (opt 0.2mm) (max 0.2mm))
+)

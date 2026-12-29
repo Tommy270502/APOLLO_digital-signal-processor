@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Apollo")(type "KiCad")(uri "${KIPRJMOD}/../libraries/Apollo.kicad_sym")(options "")(descr ""))
+)
